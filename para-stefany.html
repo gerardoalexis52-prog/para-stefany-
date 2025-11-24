@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para Ti, Stefany</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #ffe6ec;
+            margin: 0;
+            padding: 0;
+            text-align: center;
+            color: #333;
+        }
+        header {
+            background-color: #ff8fb1;
+            padding: 25px;
+            font-size: 2em;
+            color: white;
+            font-weight: bold;
+        }
+        .container {
+            padding: 25px;
+            max-width: 600px;
+            margin: 0 auto;
+            font-size: 1.2em;
+        }
+        .btn {
+            background-color: #ff4d6d;
+            color: white;
+            padding: 15px 30px;
+            font-size: 1.2em;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            margin: 10px;
+            transition: 0.3s;
+        }
+        .btn:hover {
+            background-color: #ff1f49;
+        }
+        .hidden {
+            display: none;
+        }
+        .romantic-message {
+            margin-top: 30px;
+            font-size: 1.6em;
+            color: #ff4d6d;
+            line-height: 1.5em;
+            font-weight: bold;
+            padding: 0 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        Para: Stefany Michelle Miranda Pérez
+    </header>
+
+    <div class="container">
+        <p>Desde hace tiempo guardo algo en mi corazón… algo que hoy quiero compartir contigo.</p>
+
+        <button class="btn" id="revealButton">Haz clic aquí</button>
+
+        <!-- Propuesta -->
+        <div class="hidden" id="proposalSection">
+            <p style="font-size: 1.8em; color:#ff4d6d; font-weight:bold;">¿Quieres ser mi novia, Stefany? ❤️</p>
+
+            <button class="btn" id="yesButton">Sí 💕</button>
+            <button class="btn" id="noButton">No 😢</button>
+        </div>
+
+        <!-- Mensaje romántico -->
+        <div class="hidden romantic-message" id="romanticMessage">
+            Stefany… gracias por decir que sí. ❤️  
+            No tienes idea de lo que significas para mí.  
+            Desde que llegaste a mi vida, descubrí que el amor no siempre llega con ruido,  
+            a veces aparece en silencio… y aun así lo cambia todo.  
+
+            Tú eres esa luz suave que calma,  
+            esa sonrisa que me da paz,  
+            ese detalle que convierte mi día en algo hermoso.  
+
+            Te prometo cuidarte, respetarte y amarte con el corazón limpio y sincero.  
+            Prometo caminar contigo, escucharte, apoyarte, y ser tu refugio cuando lo necesites.  
+
+            Gracias por existir, por ser tú,  
+            por darle sentido a cosas que antes eran normales  
+            y convertirlas en momentos especiales.  
+
+            Hoy, desde lo más profundo de mi alma,  
+            te digo con todo mi amor:  
+            *Qué bonito es coincidir contigo… y qué bonito es que hoy digas que sí.* ❤️
+        </div>
+
+        <!-- Mensaje si dice no -->
+        <div class="hidden romantic-message" id="sadMessage">
+            Lo entiendo…  
+            Y aun así, Stefany, siempre vas a ser alguien que recordaré con cariño. 💛
+        </div>
+
+    </div>
+
+    <script>
+        document.getElementById('revealButton').onclick = function() {
+            document.getElementById('proposalSection').classList.remove('hidden');
+        };
+
+        document.getElementById('yesButton').onclick = function() {
+            document.getElementById('romanticMessage').classList.remove('hidden');
+            document.getElementById('sadMessage').classList.add('hidden');
+        };
+
+        document.getElementById('noButton').onclick = function() {
+            document.getElementById('sadMessage').classList.remove('hidden');
+            document.getElementById('romanticMessage').classList.add('hidden');
+        };
+    </script>
+
+</body>
+</html>
